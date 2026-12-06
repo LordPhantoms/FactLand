@@ -42,6 +42,7 @@ jobs:
 
       - name: Build signed release APK
         if: steps.signing.outputs.release == 'true'
+        id: build
         env:
           KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
@@ -50,7 +51,11 @@ jobs:
           chmod +x ./gradlew
           ./gradlew :app:assembleRelease --no-daemon
           echo "apk_path=app/build/outputs/apk/release/app-release.apk" >> "$GITHUB_OUTPUT"
-        id: build
+
+      - name: Create temporary debug keystore
+        if: steps.signing.outputs.release != 'true'
+        run: |
+          keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 
       - name: Build debug APK (testing only)
         if: steps.signing.outputs.release != 'true'
@@ -67,4 +72,3 @@ jobs:
           path: ${{ steps.signing.outputs.release == 'true' && steps.build.outputs.apk_path || steps.debug.outputs.apk_path }}
           if-no-files-found: error
           retention-days: 14
-
