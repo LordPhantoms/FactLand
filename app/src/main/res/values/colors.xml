@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_black">#090909</color>
+    <color name="obsidian_card">#151515</color>
+    <color name="neon_crimson">#FF2638</color>
+    <color name="deep_crimson">#8B101B</color>
+    <color name="pure_off_white">#F5F5F5</color>
+    <color name="muted_gray">#999999</color>
+    <color name="divider_dark">#292929</color>
+</resources>

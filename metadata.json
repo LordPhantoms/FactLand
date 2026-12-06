@@ -1,0 +1,6 @@
+{
+  "name": "FACTLAND",
+  "description": "فکت‌لند: دانشنامه آفلاین فارسی برای کشف حقایق شگفت‌انگیز درباره ایران، تاریخ، جهان، علم، فضا و طبیعت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

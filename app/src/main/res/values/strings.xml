@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">FACTLAND</string>
+    <string name="app_name_fa">فکت‌لند</string>
+    <string name="app_tagline">چیزهایی که نمی‌دونی، قراره شگفت‌زده‌ات کنن!</string>
+    <string name="splash_subtitle">جهان پر از حقایق کشف‌نشده است</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_categories">دسته‌بندی‌ها</string>
+    <string name="nav_search">جست‌وجو</string>
+    <string name="nav_saved">ذخیره‌شده‌ها</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="share_chooser_title">اشتراک‌گذاری حقیقت از فکت‌لند</string>
+</resources>
